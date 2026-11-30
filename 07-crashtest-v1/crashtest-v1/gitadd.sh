@@ -5,3 +5,5 @@ git add *kicad_pcb
 git add *kicad_sch
 git add my-*
 git add sym*
+echo "Done"
+
