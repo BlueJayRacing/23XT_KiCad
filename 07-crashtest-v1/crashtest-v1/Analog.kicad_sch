@@ -2357,7 +2357,18 @@
 		)
 		(uuid "018a0e9d-38a6-4e3f-888c-6a872b1b064b")
 	)
-	(text "Sensor connectors J3-J5: DC-37 socket (female) on board, right angle, 4-40 jackscrews.\nHarness side: DC-37 plug (male), solder cup, metal backshell.\nEach channel uses 3 physically adjacent pins: 2V5 (excitation), SIGn, shield drain (GND).\nPin 19 = GND, shell = GND. Ground cable shields at the board end only.\nJ3 = CH00-11, J4 = CH12-23, J5 = CH24-35."
+	(text "CONNECTOR\nhttps://www.digikey.com/en/products/detail/amphenol-cs-commercial-products/L77SDC37S1ACH4RC309/4888692?s=N4IgjCBcoGwJxVAYygMwIYBsDOBTANCAPZQDaIAzABwUDsctIhALGGHAEwQC6hADgBcoIAMoCATgEsAdgHMQAXwWEOZEABEAwgFo6IbgqA"
+		(exclude_from_sim no)
+		(at 318.008 263.652 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+				(thickness 0.2381)
+			)
+		)
+		(uuid "30c172e6-db81-4a9d-a341-38ee30751790")
+	)
+	(text "Board side: 3xDC-37 socket (female) on board to protect adc\nHarness side: DC-37 plug (male)\nEach channel uses 3 physically adjacent pins: 2V5 (excitation), SIGn, GND\nJ3 -> CH00-11, J4 -> CH12-23, J5 -> CH24-35"
 		(exclude_from_sim no)
 		(at 381 110.49 0)
 		(effects

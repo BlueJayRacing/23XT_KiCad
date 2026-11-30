@@ -28,4 +28,5 @@
   (fp_line (start -3.135 1.75) (end 3.135 1.75) (layer F.CrtYd) (width 0.05))
   (fp_line (start -3.135 -1.75) (end -3.135 1.75) (layer F.CrtYd) (width 0.05))
   (fp_line (start 3.135 -1.75) (end 3.135 1.75) (layer F.CrtYd) (width 0.05))
+  (model "${KIPRJMOD}/my-3dmodels/TMP1075DGKR.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 )
