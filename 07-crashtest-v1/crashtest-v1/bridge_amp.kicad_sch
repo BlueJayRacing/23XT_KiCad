@@ -942,30 +942,6 @@
 		)
 		(uuid "ea12f2fe-b4a4-404c-8e25-83b934bcce95")
 	)
-	(global_label "BREF_F"
-		(shape input)
-		(at 90.17 90.17 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4835f97c-9c31-4818-8f6f-6fb0c107ac6c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 80.351 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "3V3"
 		(shape input)
 		(at 149.86 92.71 0)
@@ -1013,6 +989,17 @@
 				(justify left)
 			)
 		)
+	)
+	(hierarchical_label "BREF"
+		(shape input)
+		(at 90.17 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4835f97c-9c31-4818-8f6f-6fb0c107ac6c")
 	)
 	(hierarchical_label "AIN"
 		(shape output)

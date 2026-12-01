@@ -98,52 +98,6 @@
 		)
 	)
 	(sheet
-		(at 166.37 114.3)
-		(size 57.15 33.02)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "9fa36301-8f6b-4ec9-b276-4d69be3098fb")
-		(property "Sheetname" "ADC"
-			(at 166.37 112.9534 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.54 2.54)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "ADC.kicad_sch"
-			(at 166.37 148.4126 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2.54 2.54)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "crashtest-v1"
-				(path "/d37bea93-286f-4b16-8fb5-bff0aad4794c"
-					(page "5")
-				)
-			)
-		)
-	)
-	(sheet
 		(at 48.768 116.078)
 		(size 68.072 34.29)
 		(exclude_from_sim no)
