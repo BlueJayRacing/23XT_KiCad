@@ -1,0 +1,9 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "ads131_footprint") (type "KiCad") (uri "/Users/sophie/Desktop/Baja Projects/ADCBreakout_Board_Project/ads131_footprint.pretty") (options "") (descr ""))
+	(lib (name "0102connector") (type "KiCad") (uri "/Users/sophie/Desktop/Baja Projects/ADCBreakout_Board_Project/0102connector.pretty") (options "") (descr ""))
+	(lib (name "0108connector") (type "KiCad") (uri "/Users/sophie/Desktop/Baja Projects/ADCBreakout_Board_Project/0108connector.pretty") (options "") (descr ""))
+	(lib (name "0105connector") (type "KiCad") (uri "/Users/sophie/Desktop/Baja Projects/ADCBreakout_Board_Project/0105connector.pretty") (options "") (descr ""))
+	(lib (name "new0105") (type "KiCad") (uri "${KIPRJMOD}/new0105.pretty") (options "") (descr ""))
+	(lib (name "0105new_footprint") (type "KiCad") (uri "/Users/sophie/Desktop/Baja Projects/ADCBreakout_Board_Project/0105new_footprint.pretty") (options "") (descr ""))
+)
