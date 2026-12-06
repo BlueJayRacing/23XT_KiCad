@@ -1,4 +1,0 @@
-(fp_lib_table
-  (version 7)
-  (lib (name "00-footprints")(type "KiCad")(uri "${KIPRJMOD}/00-footprints")(options "")(descr ""))
-)
